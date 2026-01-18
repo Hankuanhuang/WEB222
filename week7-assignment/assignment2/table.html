@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Table</title>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="stylesheet" href="css/lab3-theme.css" />
+    <script src="js/table.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="center">
+        <h2>WEB222 - Assignment 2</h2>
+      </div>
+    </header>
+    <nav>
+      <div class="center">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="list.html">List</a></li>
+          <li><a href="table.html">Table</a></li>
+          <li><a href="image.html">Image</a></li>
+          <li><a href="audio.html">Audio</a></li>
+          <li><a href="video.html">Video</a></li>
+          <li><a href="honesty.html">Honesty</a></li>
+          <li><a href="creativity.html">My page</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <section class="main center">
+      <!-- Start your code here -->
+      <h2>HTML Tables</h2>
+      <div id="table1"></div>
+      <div id="table2">
+        <h2>My Course</h2>
+        <table style="border: 1px solid">
+          <caption>
+            Program Courses & Hours
+          </caption>
+          <tr>
+            <th>Course Code</th>
+            <th>Course Name</th>
+            <th>Hours / Week</th>
+          </tr>
+          <tr>
+            <td>WEB222</td>
+            <td>Web Programming</td>
+            <td style="text-align: center">4</td>
+          </tr>
+          <tr>
+            <td>APS211</td>
+            <td>applied problem solving</td>
+            <td style="text-align: center">4</td>
+          </tr>
+          <tr>
+            <td>DBS211</td>
+            <td>Database Systems</td>
+            <td style="text-align: center">4</td>
+          </tr>
+          <tr>
+            <td>SFT221</td>
+            <td>software testing</td>
+            <td style="text-align: center">4</td>
+          </tr>
+        </table>
+      </div>
+
+      <div id="table3">
+        <h2>People I Like</h2>
+
+        <table style="border: 1px solid">
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Profession</th>
+              <th>Description</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>Hayao Miyazaki</td>
+              <td>Animator</td>
+              <td>Creator of Studio Ghibli films</td>
+            </tr>
+            <tr>
+              <td>Taylor Swift</td>
+              <td>Singer</td>
+              <td>Known for storytelling music</td>
+            </tr>
+          </tbody>
+
+          <tfoot>
+            <tr>
+              <td colspan="3">End of List</td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+
+      <!-- End your code here  -->
+    </section>
+    <footer>
+      <div class="center">&copy; 2025 Han-Kuan Huang</div>
+    </footer>
+  </body>
+</html>

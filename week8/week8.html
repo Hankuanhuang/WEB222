@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Web Tools and Technologies</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f7fa;
+      margin: 0;
+      padding: 30px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #333;
+    }
+
+    /* The main grid container */
+    .grid-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr); /* 3 equal columns */
+      gap: 20px; /* space between rows and columns */
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    /* Each grid item */
+    .grid-item {
+      background-color: white;
+      border-radius: 10px;
+      border-left: 6px solid #007bff;
+      padding: 20px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+
+    .grid-item:hover {
+      transform: translateY(-5px);
+    }
+
+    .title {
+      font-size: 20px;
+      font-weight: bold;
+      color: #007bff;
+      margin-bottom: 10px;
+    }
+
+    .desc {
+      color: #444;
+      font-size: 14px;
+      line-height: 1.4;
+    }
+
+    /* Responsive: 2 columns for tablet, 1 column for mobile */
+    @media (max-width: 800px) {
+      .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 500px) {
+      .grid-container {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Web Tools / Frameworks / Technologies</h1>
+
+  <div class="grid-container">
+    <div class="grid-item">
+      <div class="title">HTML5</div>
+      <div class="desc">The standard markup language for creating web pages and applications.</div>
+    </div>
+
+    <div class="grid-item">
+      <div class="title">CSS Grid</div>
+      <div class="desc">A 2D layout system that allows you to create flexible and responsive designs easily.</div>
+    </div>
+
+    <div class="grid-item">
+      <div class="title">Bootstrap</div>
+      <div class="desc">A popular CSS framework that provides prebuilt components and responsive design utilities.</div>
+    </div>
+
+    <div class="grid-item">
+      <div class="title">Flexbox</div>
+      <div class="desc">A CSS layout module for aligning elements and distributing space within a container.</div>
+    </div>
+
+    <div class="grid-item">
+      <div class="title">TypeScript</div>
+      <div class="desc">A superset of JavaScript that adds static types for safer and more maintainable code.</div>
+    </div>
+
+    <div class="grid-item">
+      <div class="title">AJAX</div>
+      <div class="desc">A technique for loading data from a server without reloading the entire page.</div>
+    </div>
+
+    <div class="grid-item">
+      <div class="title">React</div>
+      <div class="desc">A JavaScript library for building user interfaces using reusable components.</div>
+    </div>
+
+    <div class="grid-item">
+      <div class="title">Node.js</div>
+      <div class="desc">Allows JavaScript to run on the server side to build scalable web applications.</div>
+    </div>
+
+    <div class="grid-item">
+      <div class="title">Tailwind CSS</div>
+      <div class="desc">A utility-first CSS framework that lets you design directly in your markup.</div>
+    </div>
+  </div>
+
+</body>
+</html>

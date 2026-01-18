@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lab 9 - Count Checkboxes</title>
+  </head>
+  <body>
+    <h2>Lab 9 - Count Selected Checkboxes</h2>
+
+    <form id="myForm">
+      <p>Select your hobbies:</p>
+
+      <label><input type="checkbox" name="hobby" value="music" />Music</label>
+      <label><input type="checkbox" name="hobby" value="sports" />Sports</label>
+      <label
+        ><input type="checkbox" name="hobby" value="reading" />Reading</label
+      >
+      <br /><br />
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <script>
+      function countSelectedCheckedboxes() {
+        var checkbox = document.getElementsByName("hobby");
+        var count = 0;
+
+        for (var i = 0; i < checkbox.length; i++) {
+          if (checkboxes[i].checked) {
+            count++;
+          }
+        }
+        return count;
+      }
+      document
+        .getElementbyId("myform")
+        .addEventListener("submit", function (event) {
+          event.preventDefault();
+
+          var total = countSelectedCheckedboxes();
+
+          alert("You select " + total + " checkbox(es).");
+        });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,84 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ken86\\OneDrive\\\u684C\u9762\\temp(MSI)\\SecondSemester\\02-WEB222\\week6\\lab6\\Project1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D0B581FD-34C5-46AC-89BB-F3D24CAA9BDC}|Project1\\Project1.vcxproj|C:\\Users\\ken86\\OneDrive\\\u684C\u9762\\temp(MSI)\\SecondSemester\\04-SFT221\\week8 ms2\\project-starter\\ms2\\main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0B581FD-34C5-46AC-89BB-F3D24CAA9BDC}|Project1\\Project1.vcxproj|C:\\Users\\ken86\\OneDrive\\\u684C\u9762\\temp(MSI)\\SecondSemester\\04-SFT221\\week8 ms2\\project-starter\\ms2\\mapping.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0B581FD-34C5-46AC-89BB-F3D24CAA9BDC}|Project1\\Project1.vcxproj|C:\\Users\\ken86\\OneDrive\\\u684C\u9762\\temp(MSI)\\SecondSemester\\04-SFT221\\week8 ms2\\project-starter\\ms2\\dataStructure.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0B581FD-34C5-46AC-89BB-F3D24CAA9BDC}|Project1\\Project1.vcxproj|C:\\Users\\ken86\\OneDrive\\\u684C\u9762\\temp(MSI)\\SecondSemester\\04-SFT221\\week8 ms2\\project-starter\\ms2\\mapping.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "mapping.c",
+              "DocumentMoniker": "C:\\Users\\ken86\\OneDrive\\\u684C\u9762\\temp(MSI)\\SecondSemester\\04-SFT221\\week8 ms2\\project-starter\\ms2\\mapping.c",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\04-SFT221\\week8 ms2\\project-starter\\ms2\\mapping.c",
+              "ToolTip": "C:\\Users\\ken86\\OneDrive\\\u684C\u9762\\temp(MSI)\\SecondSemester\\04-SFT221\\week8 ms2\\project-starter\\ms2\\mapping.c",
+              "RelativeToolTip": "..\\..\\..\\..\\04-SFT221\\week8 ms2\\project-starter\\ms2\\mapping.c",
+              "ViewState": "AgIAAPAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-11-07T14:37:06.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.c",
+              "DocumentMoniker": "C:\\Users\\ken86\\OneDrive\\\u684C\u9762\\temp(MSI)\\SecondSemester\\04-SFT221\\week8 ms2\\project-starter\\ms2\\main.c",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\04-SFT221\\week8 ms2\\project-starter\\ms2\\main.c",
+              "ToolTip": "C:\\Users\\ken86\\OneDrive\\\u684C\u9762\\temp(MSI)\\SecondSemester\\04-SFT221\\week8 ms2\\project-starter\\ms2\\main.c",
+              "RelativeToolTip": "..\\..\\..\\..\\04-SFT221\\week8 ms2\\project-starter\\ms2\\main.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-11-07T13:29:02.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "mapping.h",
+              "DocumentMoniker": "C:\\Users\\ken86\\OneDrive\\\u684C\u9762\\temp(MSI)\\SecondSemester\\04-SFT221\\week8 ms2\\project-starter\\ms2\\mapping.h",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\04-SFT221\\week8 ms2\\project-starter\\ms2\\mapping.h",
+              "ToolTip": "C:\\Users\\ken86\\OneDrive\\\u684C\u9762\\temp(MSI)\\SecondSemester\\04-SFT221\\week8 ms2\\project-starter\\ms2\\mapping.h",
+              "RelativeToolTip": "..\\..\\..\\..\\04-SFT221\\week8 ms2\\project-starter\\ms2\\mapping.h",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAAKwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-07T13:29:00.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "dataStructure.h",
+              "DocumentMoniker": "C:\\Users\\ken86\\OneDrive\\\u684C\u9762\\temp(MSI)\\SecondSemester\\04-SFT221\\week8 ms2\\project-starter\\ms2\\dataStructure.h",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\04-SFT221\\week8 ms2\\project-starter\\ms2\\dataStructure.h",
+              "ToolTip": "C:\\Users\\ken86\\OneDrive\\\u684C\u9762\\temp(MSI)\\SecondSemester\\04-SFT221\\week8 ms2\\project-starter\\ms2\\dataStructure.h",
+              "RelativeToolTip": "..\\..\\..\\..\\04-SFT221\\week8 ms2\\project-starter\\ms2\\dataStructure.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-07T13:28:58.882Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

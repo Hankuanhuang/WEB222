@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>validation + Fetch Example</title>
+  </head>
+  <body>
+    <h2>Leture 11 - Validation + Fetch Example</h2>
+
+    <div id="result" style="margin-bottom: 1rem; color: darkgreen"></div>
+
+    <form
+      action="https://httpbin.org/post"
+      id="form1"
+      name="form1"
+      method="post"
+    >
+    <label for="name">Name:</label>
+    <input id="name" name="name" type="text" placeholder="Enter your name">
+    <br><br>
+
+    <label for="phone">Phone</label>
+    <input type="text" id="phone" name="phone" placeholder="123-456-7890">
+    <br><br>
+
+    <p>Select at least 1 hobby:</p>
+    <label><input type="checkbox" name="hobby" value="music">Music</label>
+    <label><input type="checkbox" name="hobby" value="sports">Sports</label>
+    <label><input type="checkbox" name="hobby" value="reading">Reading</label>
+    <br><br>
+
+    <label for="drink">Drink:</label>
+    <select name="drink" id="drink"></select>
+        <option value="">-- Choose --</option>
+        <option value="water">Water</option>
+        <option value="coffee">Coffee</option>
+        <option value="tea">Tea</option>
+    </select>
+    <br><br>
+
+    <label for="comments">Comments: </label><br> 
+    <textarea name="comments" id="comments" rows="4" cols="40"></textarea>
+    <br><br>
+
+    <button type="submit">Submit</button>
+    <button type="reset">Clear</button>
+    </form>
+
+    <script>
+        const form = document.getElementById("form1");
+        const resultBox = document.getElementById("result");
+
+        form.addEventListener("submit", async function(event){
+            event.preventDefault();
+
+            resultBox.textContent = "";
+
+            const isValid = validationForm();
+            if (!isValid){
+                return;
+            }
+            const formData = new formData(form);
+                try {
+                    const response = await fetch (form.action,{
+                        method: form.methed,
+                        body: formData
+                    });
+
+                    const data = await response.json();
+                    console.log("Server response:", data);
+
+                    resultBox.style.color = "green";
+                    resultBox.textContent = "Form submitted successfully!";
+                }catch (err){
+                    console.error("Error sending form:", err);
+                    resultBox.style.color = "red";
+                    resultBox.textContent = "Error sending form. Please try again.";
+                }
+
+                });
+
+            }
+        }
+
+
+    </script>
+
+
+
+
+
+  </body>
+</html>

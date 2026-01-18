@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Validation Example</title>
+  </head>
+  <body>
+    <h2>Lecture 11 - Validation Example</h2>
+    <form
+      name="form1"
+      method="post"
+      action="https://httpbin.org/post"
+      onsubmit="return validationForm();"
+    >
+      <!--Name: alphabet letters + min Length -->
+      <label for="name">Name:</label>
+      <input id="name" name="name" type="text" placeholder="Enter your name" />
+      <br /><br />
+
+      <!-- Phone: xxx-xxx-xxxx -->
+      <label for="phone">Phone:</label>
+      <input id="phone" name="phone" type="text" placeholder="123-456-7890" />
+      <br /><br />
+
+      <!--checkbox group-->
+      v
+      <!--Select list-->
+      <label for="drink">Drink:</label>
+      <select id="drink" name="drink">
+        <option value="">-- choose --</option>
+        <option value="water">Water</option>
+        <option value="coffee">Coffee</option>
+        <option value="tea">Tea</option>
+      </select>
+      <br /><br />
+
+      <!-- Textarea -->
+      <label for="comments">Comments: </label><br />
+      <textarea name="comments" id="comments" rows="4" cols="40"></textarea>
+      <br /><br />
+
+      <button type="submit">Submit</button>
+      <button type="reset">Clear</button>
+    </form>
+
+    <script>
+      function validationForm() {
+        //Name validation//
+        var name = document.form1.name.value.trim();
+        if (name.length < 4) {
+          alert("Name must be at least 4 characters.");
+          document.form1.name.focus();
+          return false;
+        }
+
+        // rule: all alphabet letters
+        for (var i = 0; i < name.length; i++) {
+          var ch = name.charAt(i).toUpperCase();
+          if (ch < "A" || ch > "Z") {
+            alert("Name must contain alphabet letters only.");
+            document.form1.name.focus();
+            return false;
+          }
+        }
+
+        // Phone validation//
+        var phone = document.form1.phone.value.trim();
+        var phonePattern = /^\d{3}\d{3}\d{4}$/;
+        if (!phonePattern.test(phone)) {
+          alert("Phone must be in the format 123-456-7890.");
+          document.form1.phone.focus();
+          return false;
+        }
+
+        //checkbox validation//
+        var hobbies = document.form1.hobby;
+        var hobbyChecked = false;
+        for (var i = 0; i < hobbies.length; i++) {
+          if (hobbies[i].checked) {
+            hobbyChecked = true;
+          }
+        }
+        if (!hobbyChecked) {
+          alert("Please select at least one hobby.");
+          return false;
+        }
+
+        //Select validation//
+        var drink = document.form1.drink;
+        if (drink.selectedIndex === 0) {
+          alert("Please choose a drink.");
+          drink.focus();
+          return false;
+        }
+
+        //Textarea Validation//
+        var comments = document.form1.comments.value.trim();
+        if (comments.length === 0) {
+          alert("Comments cannot be empty.");
+          document.form1.comments.focus();
+          return false;
+        }
+
+        // All Good -> allow submit
+        return true;
+      }
+    </script>
+  </body>
+</html>

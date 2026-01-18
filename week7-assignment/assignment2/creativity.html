@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>creativity</title>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="stylesheet" href="css/lab3-theme.css" />
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f0f0f0;
+        margin: 0;
+        padding: 30px;
+      }
+
+      h1 {
+        text-align: center;
+        margin-bottom: 25px;
+        color: #333;
+        font-weight: bold;
+      }
+
+      .grid-container {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        max-width: 1000px;
+        margin: 0 auto;
+      }
+
+      .grid-item {
+        background: white;
+        border-radius: 10px;
+        padding: 20px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        border-left: 6px solid #007bff;
+        transition: transform 0.2s;
+      }
+      .grid-item:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+      }
+
+      .grid-item h2 {
+        margin-top: 0;
+        color: #007bff;
+      }
+
+      .grid-item p {
+        font-size: 14px;
+        color: #444;
+        line-height: 1.4;
+      }
+      .language {
+        border-left-color: #7b5cf3;
+      }
+      .framework {
+        border-left-color: #0b6efd;
+      }
+      .layout {
+        border-left-color: #22b573;
+      }
+      .data {
+        border-left-color: #ff7a59;
+      }
+      .tool {
+        border-left-color: #ffb400;
+      }
+
+      .trex-img {
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+        margin-top: 10px;
+        transition: transform 0.3s ease;
+      }
+
+      .trex-img:hover {
+        transform: scale(1.1);
+      }
+
+      @media (max-width: 800px) {
+        .grid-container {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      @media (max-width: 500px) {
+        .grid-container {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="center">
+        <h2>WEB222 - Assignment 2</h2>
+      </div>
+    </header>
+    <nav>
+      <div class="center">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="list.html">List</a></li>
+          <li><a href="table.html">Table</a></li>
+          <li><a href="image.html">Image</a></li>
+          <li><a href="audio.html">Audio</a></li>
+          <li><a href="video.html">Video</a></li>
+          <li><a href="honesty.html">Honesty</a></li>
+          <li><a href="creativity.html">My page</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <section class="main center">
+      <!-- Start your code here -->
+      <h1>🦕🦖🦕🦖🦕🦕🦖🦕🦖My Pets🦖🦕🦖🦕🦖🦕🦖🦕🦖🦕</h1>
+
+      <div class="grid-container">
+        <div class="grid-item language">
+          <h2>trex</h2>
+          <img src="./img/dinosaurus/trex.jpg" alt="T-Rex" class="trex-img" />
+          <p>
+            A massive carnivore known for its powerful jaws and dominant
+            presence at the top of the food chain.
+          </p>
+        </div>
+
+        <div class="grid-item framework">
+          <h2>Velociraptor</h2>
+          <img
+            src="./img/dinosaurus/Velociraptor.jpg"
+            alt="T-Rex"
+            class="trex-img"
+          />
+          <p>
+            A fast and intelligent predator that hunted in packs and relied on
+            speed and agility.
+          </p>
+        </div>
+
+        <div class="grid-item layout">
+          <h2>Triceratops</h2>
+          <img
+            src="./img/dinosaurus/Triceratops.jpg"
+            alt="T-Rex"
+            class="trex-img"
+          />
+          <p>
+            A herbivorous dinosaur recognized by its three facial horns and
+            large frill for protection.
+          </p>
+        </div>
+
+        <div class="grid-item data">
+          <h2>Stegosaurus</h2>
+          <img
+            src="./img/dinosaurus/Stegosaurus.jpg"
+            alt="T-Rex"
+            class="trex-img"
+          />
+          <p>
+            Fetch data from servers asynchronously without reloading the page.
+          </p>
+        </div>
+
+        <div class="grid-item language">
+          <h2>Brachiosaurus</h2>
+          <img
+            src="./img/dinosaurus/Brachiosaurus.jpg"
+            alt="T-Rex"
+            class="trex-img"
+          />
+          <p>
+            The main scripting language of the web, used foor interactive
+            content.
+          </p>
+        </div>
+
+        <div class="grid-item framework">
+          <h2>Spinosaurus</h2>
+          <img
+            src="./img/dinosaurus/Spinosaurus.jpg"
+            alt="T-Rex"
+            class="trex-img"
+          />
+          <p>
+            Component-based library for building fast, reusable user interfacse.
+          </p>
+        </div>
+
+        <div class="grid-item layout">
+          <h2>CSS Grid</h2>
+          <p>
+            Two-dimensioal layout system that controls rows and columns easily.
+          </p>
+        </div>
+
+        <div class="grid-item data">
+          <h2>Rest API</h2>
+          <p>
+            Proviides structured communication between front-end and back-end.
+          </p>
+        </div>
+
+        <div class="grid-item tool">
+          <h2>Git & GitHub</h2>
+          <p>
+            Version controls system and collaboration platform for developers.
+          </p>
+        </div>
+      </div>
+
+      <!-- End your code here  -->
+    </section>
+    <footer>
+      <div class="center">&copy; 2025 Han-Kuan Huang</div>
+    </footer>
+  </body>
+</html>

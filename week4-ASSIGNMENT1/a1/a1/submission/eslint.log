@@ -1,0 +1,11 @@
+
+> web222-assignment-1@5.0.0 eslint
+> eslint src/**/*.js
+
+
+C:\Users\ken86\OneDrive\桌面\temp(MSI)\SecondSemester\02-WEB222\week4-ASSIGNMENT1\a1\a1\src\solutions.js
+  632:28  error  'Set' is not defined  no-undef
+  642:29  error  'Set' is not defined  no-undef
+
+✖ 2 problems (2 errors, 0 warnings)
+

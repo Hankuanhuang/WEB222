@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <title>Checkbox Counter</title>
+  </head>
+  <body>
+    <h2>Choice your smartphone brand</h2>
+
+    <form id="myForm" action="https://httpbin.org/post" method="post">
+      <p id="counter"></p>
+
+      <label>
+        <input type="checkbox" name="brand" value="apple" />
+        <img src="apple.jpeg" width="50" alt="Apple logo" /> Apple </label
+      ><br />
+
+      <label>
+        <input type="checkbox" name="brand" value="samsung" />
+        <img src="samsung.jpeg" width="50" alt="Samsung logo" /> Samsung </label
+      ><br />
+
+      <label>
+        <input type="checkbox" name="brand" value="oneplus" />
+        <img src="OnePlus.png" width="50" alt="One Plus logo" /> One Plus </label
+      ><br />
+
+      <label>
+        <input type="checkbox" name="brand" value="Xiaomi" />
+        <img src="Xiaomi.png" width="50" alt="Xiaomi logo" /> Xiaomi </label
+      ><br />
+
+      <label>
+        <input type="checkbox" name="brand" value="Sony" />
+        <img src="Sony.png" width="50" alt="Sony logo" /> Sony </label
+      ><br />
+
+      <label>
+        <input type="checkbox" name="brand" value="Motorola" />
+        <img src="Motorola.jpg" width="50" alt="Motorola logo" />
+        Motorola </label
+      ><br />
+
+      <button type="button" onclick="countCheckboxes()">Submit</button>
+    </form>
+    <script src="checkbox.js"></script>
+
+ 
+  </body>
+</html>

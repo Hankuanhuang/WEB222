@@ -1,0 +1,17 @@
+body{
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+    padding: 20px;
+}
+
+h1{
+    margin-bottom: 20px;
+}
+
+.box {
+    background: #cce5ff;
+    border: 5px solid #004a99;
+    padding: 20px;
+    margin: 30px;
+    width: 200px;
+}

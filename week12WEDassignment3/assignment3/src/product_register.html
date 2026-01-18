@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Han Kuan Huang - Product Registration</title>
+  <link rel="stylesheet" href="https://unpkg.com/mvp.css" />
+  <style>
+    main {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 2rem;
+    }
+    #errorPanel {
+      border: 1px solid #e57373;
+      background: #ffebee;
+      padding: 1rem;
+      border-radius: 5px;
+    }
+    #errorPanel.hidden {
+      display: none;
+    }
+    #errorPanel h3 {
+      margin-top: 0;
+    }
+     header{
+      margin-bottom: -200px;
+    }
+  </style>
+</head>
+<body>
+<header>
+  <h1>Product Registration</h1>
+  <nav>
+    <ul>
+      <li><a href="index.html"><strong>Home</strong></a></li>
+      <li><a href="about.html"><strong>About</strong></a></li>
+      <li><a href="product_register.html"><strong>Register Product</strong></a></li>
+      <li><a href="honesty.html"><strong>Honesty</strong></a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  
+  <section>
+    <form name="signup"
+          id="signup"
+          method="post"
+          action="https://httpbin.org/post">
+      <header>
+        <h2>Supplier Product Form</h2>
+        <p>Please complete all the fields below. All fields are required.</p>
+      </header>
+
+      <!-- Product ID -->
+      <label for="productId">Product ID (8 digits)</label>
+      <input
+        type="text"
+        id="productId"
+        name="productId"
+        required
+        placeholder="examp：12345678"
+      />
+
+      <!-- Description -->
+      <label for="description">Product Description</label>
+      <textarea
+        id="description"
+        name="description"
+        rows="4"
+        required
+        placeholder="At least 20 characters. Please provide a simple description of the product’s key features."
+      ></textarea>
+
+      <!-- Price -->
+      <label for="price">Price (1 ~ 999)</label>
+      <input
+        type="number"
+        id="price"
+        name="price"
+        min="1"
+        max="999"
+        step="1"
+        required
+        placeholder="example：599"
+      />
+
+      <!-- Username -->
+      <label for="username">Supplier Username</label>
+      <input
+        type="text"
+        id="username"
+        name="username"
+        required
+        placeholder="Must start with an English letter and contain at least 4 characters."
+      />
+
+      <!-- Status -->
+      <fieldset>
+        <legend>Supplier Status (Select at least one option.)</legend>
+        <input type="checkbox" id="statusNew" name="status" value="New Supplier" />
+        <label for="statusNew">New Supplier</label><br />
+
+        <input type="checkbox" id="statusContract" name="status" value="Contract Signed" />
+        <label for="statusContract">Contract Signed</label><br />
+
+        <input type="checkbox" id="statusQuality" name="status" value="Quality Tested" />
+        <label for="statusQuality">Quality Tested</label>
+      </fieldset>
+
+      <!-- Email -->
+      <label for="email">Supplier Email</label>
+      <input
+        type="email"
+        id="email"
+        name="email"
+        required
+        placeholder="example@email.com"
+      />
+
+      <!--  -->
+      <input
+        type="hidden"
+        name="FullName"
+        id="FullName"
+        value="Han Kuan Huang"
+      />
+      <input
+        type="hidden"
+        name="studentId"
+        id="studentId"
+        value="141140244"
+      />
+
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </form>
+  </section>
+
+  <!--  -->
+  <aside id="errorPanel" class="hidden">
+    <h3>Please correct the following errors:</h3>
+    <ul id="errorList"></ul>
+  </aside>
+</main>
+
+<script>
+  const form = document.getElementById('signup');
+  const errorPanel = document.getElementById('errorPanel');
+  const errorList = document.getElementById('errorList');
+
+  form.addEventListener('submit', function (e) {
+    const errors = [];
+
+    const productId = document.getElementById('productId').value.trim();
+    const description = document.getElementById('description').value.trim();
+    const priceValue = document.getElementById('price').value.trim();
+    const username = document.getElementById('username').value.trim();
+    const emailInput = document.getElementById('email');
+    const statusChecked = document.querySelectorAll('input[name="status"]:checked');
+
+    // Product ID：8 
+    if (!/^\d{8}$/.test(productId)) {
+      errors.push('Product ID must be 8 digits (e.g., 12345678).');
+    }
+
+    // Description：least 20
+    if (description.length < 20) {
+      errors.push('Product Description: at least 20 characters are required. Please provide more details.');
+    }
+
+    // Price： 1~999
+    const price = parseInt(priceValue, 10);
+    if (isNaN(price)) {
+      errors.push('Price must be a number and cannot be empty.');
+    } else {
+      if (!Number.isInteger(price)) {
+        errors.push('Price must be an integer and cannot contain decimals.');
+      }
+      if (price <= 0 || price >= 1000) {
+        errors.push('Price must be between 1 and 999.');
+      }
+    }
+
+    // Username：
+    if (username.length < 4) {
+      errors.push('Supplier Username At least 4 characters are required.');
+    }
+    if (!/^[A-Za-z]/.test(username)) {
+      errors.push('Supplier Username Must start with an English letter.');
+    }
+
+    // Status：
+    if (statusChecked.length === 0) {
+      errors.push('Please select at least one option. Supplier Status。');
+    }
+
+    // Email：
+    if (!emailInput.checkValidity()) {
+      errors.push('Supplier Email Invalid format. Please enter a valid one. Email。');
+    }
+
+
+    if (errors.length > 0) {
+      e.preventDefault();
+
+      errorList.innerHTML = '';
+      errors.forEach(function (msg) {
+        const li = document.createElement('li');
+        li.textContent = msg;
+        errorList.appendChild(li);
+      });
+      errorPanel.classList.remove('hidden');
+      errorPanel.scrollIntoView({ behavior: 'smooth' });
+    } else {
+      
+      errorList.innerHTML = '';
+      errorPanel.classList.add('hidden');
+      alert('The form has been successfully submitted. Thank you for your registration!');
+    }
+  });
+</script>
+
+</body>
+</html>

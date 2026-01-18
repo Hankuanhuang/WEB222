@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ken86\\OneDrive\\\u684C\u9762\\temp(MSI)\\SecondSemester\\02-WEB222\\week6\\new\\NodeConsoleApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B6653670-937A-FD82-8420-66A1C2390AED}|NodeConsoleApp1\\NodeConsoleApp1.esproj|c:\\users\\ken86\\onedrive\\\u684C\u9762\\temp(msi)\\secondsemester\\02-web222\\week6\\new\\nodeconsoleapp1\\nodeconsoleapp1\\lab5.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{B6653670-937A-FD82-8420-66A1C2390AED}|NodeConsoleApp1\\NodeConsoleApp1.esproj|solutionrelative:nodeconsoleapp1\\lab5.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6653670-937A-FD82-8420-66A1C2390AED}|NodeConsoleApp1\\NodeConsoleApp1.esproj|c:\\users\\ken86\\onedrive\\\u684C\u9762\\temp(msi)\\secondsemester\\02-web222\\week6\\new\\nodeconsoleapp1\\nodeconsoleapp1\\app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{B6653670-937A-FD82-8420-66A1C2390AED}|NodeConsoleApp1\\NodeConsoleApp1.esproj|solutionrelative:nodeconsoleapp1\\app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "app.js",
+              "DocumentMoniker": "C:\\Users\\ken86\\OneDrive\\\u684C\u9762\\temp(MSI)\\SecondSemester\\02-WEB222\\week6\\new\\NodeConsoleApp1\\NodeConsoleApp1\\app.js",
+              "RelativeDocumentMoniker": "NodeConsoleApp1\\app.js",
+              "ToolTip": "C:\\Users\\ken86\\OneDrive\\\u684C\u9762\\temp(MSI)\\SecondSemester\\02-WEB222\\week6\\new\\NodeConsoleApp1\\NodeConsoleApp1\\app.js",
+              "RelativeToolTip": "NodeConsoleApp1\\app.js",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAAAEAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-10T18:18:56.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "lab5.js",
+              "DocumentMoniker": "C:\\Users\\ken86\\OneDrive\\\u684C\u9762\\temp(MSI)\\SecondSemester\\02-WEB222\\week6\\new\\NodeConsoleApp1\\NodeConsoleApp1\\lab5.js",
+              "RelativeDocumentMoniker": "NodeConsoleApp1\\lab5.js",
+              "ToolTip": "C:\\Users\\ken86\\OneDrive\\\u684C\u9762\\temp(MSI)\\SecondSemester\\02-WEB222\\week6\\new\\NodeConsoleApp1\\NodeConsoleApp1\\lab5.js",
+              "RelativeToolTip": "NodeConsoleApp1\\lab5.js",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-10T19:58:22.214Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
